@@ -4,7 +4,7 @@ import WordDisplay from './components/WordDisplay'
 function App() {
 
   return (
-    <div className="main-container">
+    <div className="app">
       <WordDisplay />
     </div>
   )
